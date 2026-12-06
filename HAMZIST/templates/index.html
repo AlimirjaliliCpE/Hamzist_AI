@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e19">
+
+    <title>همزیست | HAMZIST</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <a href="#overview" class="brand">
+            <div class="brand-mark">H</div>
+            <div class="brand-info">
+                <strong>همزیست</strong>
+                <span>HAMZIST</span>
+            </div>
+        </a>
+
+        <div class="menu-label">منوی اصلی</div>
+
+        <nav class="navigation">
+            <a href="#overview" class="nav-link active">
+                <span class="nav-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="#factories" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>کارخانه‌ها</span>
+            </a>
+
+            <a href="#wastes" class="nav-link">
+                <span class="nav-icon">♻</span>
+                <span>ضایعات صنعتی</span>
+            </a>
+
+            <a href="#demands" class="nav-link">
+                <span class="nav-icon">◈</span>
+                <span>نیازهای صنعتی</span>
+            </a>
+
+            <a href="#matching" class="nav-link">
+                <span class="nav-icon">⌘</span>
+                <span>تطبیق هوشمند</span>
+            </a>
+
+            <a href="#requests" class="nav-link">
+                <span class="nav-icon">⇄</span>
+                <span>درخواست‌های همکاری</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-status">
+                <span class="status-light"></span>
+                <span>سامانه در حال فعالیت</span>
+            </div>
+            <div class="version">HAMZIST · MVP 1.0</div>
+        </div>
+    </aside>
+
+
+    <main class="main-content" id="overview">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">همزیست <span>/</span> داشبورد</div>
+                <h1>داشبورد مدیریتی</h1>
+                <p>نمای کلی فعالیت‌های شبکه همزیستی صنعتی</p>
+            </div>
+
+            <div class="topbar-left">
+                <div class="live-status">
+                    <span class="status-light"></span>
+                    سیستم آنلاین
+                </div>
+
+                <div class="profile-avatar">H</div>
+            </div>
+        </header>
+
+
+        <section class="welcome-banner">
+            <div class="banner-content">
+                <span class="eyebrow">INDUSTRIAL SYMBIOSIS PLATFORM</span>
+                <h2>منابع بلااستفاده را<br><span>به فرصت تبدیل کنیم.</span></h2>
+                <p>
+                    بستری هوشمند برای اتصال منابع مازاد به نیازهای
+                    واقعی صنعت و خلق ارزش مشترک.
+                </p>
+
+                <a href="#matching" class="banner-button">
+                    مشاهده تطبیق‌ها
+                    <span>←</span>
+                </a>
+            </div>
+
+            <div class="banner-graphic">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+                <div class="core-symbol">H</div>
+                <span class="orbit-dot dot-one"></span>
+                <span class="orbit-dot dot-two"></span>
+                <span class="orbit-dot dot-three"></span>
+            </div>
+        </section>
+
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon cyan">▦</span>
+                    <span class="stat-caption">شبکه صنعتی</span>
+                </div>
+                <strong id="factoryCount">۰</strong>
+                <span class="stat-title">کارخانه ثبت‌شده</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon green">♻</span>
+                    <span class="stat-caption">منابع موجود</span>
+                </div>
+                <strong id="wasteCount">۰</strong>
+                <span class="stat-title">عرضه ضایعات صنعتی</span>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon purple">◈</span>
+                    <span class="stat-caption">تقاضای بازار</span>
+                </div>
+                <strong id="demandCount">۰</strong>
+                <span class="stat-title">نیاز ثبت‌شده</span>
+            </article>
+
+            <article class="stat-card highlight-card">
+                <div class="stat-top">
+                    <span class="stat-icon orange">⌘</span>
+                    <span class="stat-caption">موتور تطبیق</span>
+                </div>
+                <strong id="matchCount">۰</strong>
+                <span class="stat-title">آخرین تطبیق بررسی‌شده</span>
+            </article>
+
+        </section>
+
+
+        <section class="content-grid">
+
+            <div class="panel" id="factories">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">INDUSTRIAL NETWORK</span>
+                        <h3>کارخانه‌های عضو</h3>
+                    </div>
+                    <span class="panel-count" id="factoryBadge">۰ کارخانه</span>
+                </div>
+
+                <div id="factoryList" class="data-list">
+                    <div class="loading">در حال دریافت اطلاعات...</div>
+                </div>
+            </div>
+
+
+            <div class="panel" id="wastes">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">AVAILABLE RESOURCES</span>
+                        <h3>ضایعات قابل عرضه</h3>
+                    </div>
+                    <span class="panel-count" id="wasteBadge">۰ مورد</span>
+                </div>
+
+                <div id="wasteList" class="data-list">
+                    <div class="loading">در حال دریافت اطلاعات...</div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="panel full-panel" id="demands">
+            <div class="panel-heading">
+                <div>
+                    <span class="section-kicker">INDUSTRIAL DEMAND</span>
+                    <h3>نیازهای ثبت‌شده کارخانه‌ها</h3>
+                </div>
+                <span class="panel-count" id="demandBadge">۰ نیاز</span>
+            </div>
+
+            <div id="demandList" class="data-list demand-list">
+                <div class="loading">در حال دریافت اطلاعات...</div>
+            </div>
+        </section>
+
+
+        <!-- INTELLIGENT MATCHING -->
+
+        <section class="panel matching-panel" id="matching">
+            <div class="panel-heading">
+                <div>
+                    <span class="section-kicker">INTELLIGENT MATCHING ENGINE</span>
+                    <h3>موتور تطبیق هوشمند</h3>
+                    <p class="panel-description">
+                        نیاز یک کارخانه را انتخاب کنید تا منابع متناسب با آن شناسایی شوند.
+                    </p>
+                </div>
+                <div class="ai-chip">✦ LOCAL AI</div>
+            </div>
+
+            <div class="ai-status-row">
+                <span class="status-light"></span>
+                <span id="aiStatusText">موتور تحلیل هوشمند</span>
+                <span class="ai-model-name">Ollama · gpt-oss:20b</span>
+            </div>
+
+            <div class="matching-controls">
+                <select id="demandId">
+                    <option value="">انتخاب نیاز کارخانه...</option>
+                </select>
+
+                <button id="matchButton" type="button">
+                    <span>⌘</span>
+                    تحلیل و تطبیق
+                </button>
+            </div>
+
+            <div id="matchList" class="match-results">
+                <div class="empty-state">
+                    <div class="empty-icon">⌘</div>
+                    <strong>منتظر شروع تحلیل هستیم</strong>
+                    <span>یک نیاز را انتخاب کنید تا پیشنهادهای مناسب نمایش داده شوند.</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- COOPERATION REQUEST MANAGEMENT -->
+
+        <section class="panel full-panel requests-panel" id="requests">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="section-kicker">COOPERATION MANAGEMENT</span>
+                    <h3>مدیریت درخواست‌های همکاری</h3>
+                    <p class="panel-description">
+                        بررسی درخواست‌ها، مشاهده جزئیات و مدیریت ارتباط میان کارخانه‌ها.
+                    </p>
+                </div>
+
+                <button
+                    type="button"
+                    id="refreshRequestsButton"
+                    class="refresh-button"
+                >
+                    ↻ به‌روزرسانی
+                </button>
+            </div>
+
+            <div class="request-summary">
+                <div class="request-summary-card">
+                    <span>همه درخواست‌ها</span>
+                    <strong id="allRequestCount">۰</strong>
+                </div>
+
+                <div class="request-summary-card pending-summary">
+                    <span>در انتظار بررسی</span>
+                    <strong id="pendingRequestCount">۰</strong>
+                </div>
+
+                <div class="request-summary-card accepted-summary">
+                    <span>پذیرفته‌شده</span>
+                    <strong id="acceptedRequestCount">۰</strong>
+                </div>
+
+                <div class="request-summary-card rejected-summary">
+                    <span>ردشده</span>
+                    <strong id="rejectedRequestCount">۰</strong>
+                </div>
+            </div>
+
+            <div class="request-toolbar">
+                <div class="request-filters">
+                    <button
+                        type="button"
+                        class="request-filter active"
+                        data-request-filter="all"
+                    >
+                        همه
+                    </button>
+
+                    <button
+                        type="button"
+                        class="request-filter"
+                        data-request-filter="pending"
+                    >
+                        در انتظار بررسی
+                    </button>
+
+                    <button
+                        type="button"
+                        class="request-filter"
+                        data-request-filter="accepted"
+                    >
+                        پذیرفته‌شده
+                    </button>
+
+                    <button
+                        type="button"
+                        class="request-filter"
+                        data-request-filter="rejected"
+                    >
+                        ردشده
+                    </button>
+                </div>
+            </div>
+
+            <div id="requestList" class="request-list">
+                <div class="loading">
+                    در حال دریافت درخواست‌ها...
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- REGISTRATION FORMS -->
+
+        <section class="forms-grid">
+
+            <div class="panel form-panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">NEW FACTORY</span>
+                        <h3>ثبت کارخانه جدید</h3>
+                    </div>
+                    <span class="form-icon">▦</span>
+                </div>
+
+                <form id="factoryForm">
+                    <label>نام کارخانه</label>
+                    <input name="name" required placeholder="مثلاً صنایع فولاد یزد">
+
+                    <label>نوع صنعت</label>
+                    <input name="industry" placeholder="مثلاً فولاد و فلزات">
+
+                    <label>شهر</label>
+                    <input name="city" placeholder="مثلاً یزد">
+
+                    <label>شماره تماس</label>
+                    <input name="phone" placeholder="شماره تماس کارخانه">
+
+                    <label>توضیحات</label>
+                    <textarea name="description" rows="2" placeholder="معرفی کوتاه کارخانه"></textarea>
+
+                    <button class="submit-button" type="submit">ثبت کارخانه</button>
+                </form>
+            </div>
+
+
+            <div class="panel form-panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">NEW RESOURCE</span>
+                        <h3>ثبت ضایعات صنعتی</h3>
+                    </div>
+                    <span class="form-icon green">♻</span>
+                </div>
+
+                <form id="wasteForm">
+                    <label>کارخانه عرضه‌کننده</label>
+                    <select name="factory_id" class="factory-select" required>
+                        <option value="">انتخاب کارخانه...</option>
+                    </select>
+
+                    <label>عنوان ضایعات</label>
+                    <input name="title" required placeholder="مثلاً ضایعات برش فولاد">
+
+                    <label>دسته‌بندی</label>
+                    <input name="category" required placeholder="مثلاً فلزات">
+
+                    <label>مقدار</label>
+                    <div class="input-row">
+                        <input name="quantity" type="number" min="0.01" step="any" required placeholder="مقدار">
+                        <select name="unit">
+                            <option value="kg">کیلوگرم</option>
+                            <option value="ton">تن</option>
+                            <option value="piece">عدد</option>
+                        </select>
+                    </div>
+
+                    <label>کیفیت و مشخصات</label>
+                    <input name="quality" placeholder="مثلاً قابل بازیافت">
+
+                    <label>قیمت هر واحد (تومان)</label>
+                    <input name="price" type="number" min="0" step="any" value="0">
+
+                    <label>توضیحات</label>
+                    <textarea name="description" rows="2" placeholder="مشخصات بیشتر ضایعات"></textarea>
+
+                    <button class="submit-button" type="submit">ثبت ضایعات</button>
+                </form>
+            </div>
+
+
+            <div class="panel form-panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">NEW DEMAND</span>
+                        <h3>ثبت نیاز صنعتی</h3>
+                    </div>
+                    <span class="form-icon purple">◈</span>
+                </div>
+
+                <form id="demandForm">
+                    <label>کارخانه متقاضی</label>
+                    <select name="factory_id" class="factory-select" required>
+                        <option value="">انتخاب کارخانه...</option>
+                    </select>
+
+                    <label>عنوان نیاز</label>
+                    <input name="title" required placeholder="مثلاً نیاز به ضایعات فولادی">
+
+                    <label>دسته‌بندی</label>
+                    <input name="category" required placeholder="مثلاً فلزات">
+
+                    <label>مقدار موردنیاز</label>
+                    <div class="input-row">
+                        <input name="quantity" type="number" min="0.01" step="any" required placeholder="مقدار">
+                        <select name="unit">
+                            <option value="kg">کیلوگرم</option>
+                            <option value="ton">تن</option>
+                            <option value="piece">عدد</option>
+                        </select>
+                    </div>
+
+                    <label>حداکثر قیمت هر واحد (تومان)</label>
+                    <input name="max_price" type="number" min="0" step="any" value="0">
+
+                    <label>شهر</label>
+                    <input name="city" placeholder="مثلاً یزد">
+
+                    <label>مشخصات موردنیاز</label>
+                    <textarea name="specifications" rows="2" placeholder="مشخصات فنی مورد انتظار"></textarea>
+
+                    <button class="submit-button" type="submit">ثبت نیاز</button>
+                </form>
+            </div>
+
+        </section>
+
+
+        <footer class="footer">
+            <span>همزیست | HAMZIST</span>
+            <span>ایجاد ارزش از طریق همزیستی صنعتی</span>
+        </footer>
+
+    </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="/static/js/app.js"></script>
+
+</body>
+</html>
